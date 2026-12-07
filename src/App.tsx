@@ -26,10 +26,8 @@ export const App = () => {
 
   return (
     <ClickSpark sparkColor={[palette.violet, palette.lilac, palette.cyan]} sparkCount={9} sparkRadius={22}>
-      <div className="page">
+      <div className={isLoading ? 'page page--loading' : 'page'}>
         <GridBackdrop />
-        <div className="page__halo page__halo--left" aria-hidden="true" />
-        <div className="page__halo page__halo--right" aria-hidden="true" />
 
         <Header activeSection={section} onNavigate={scrollToSection} />
 

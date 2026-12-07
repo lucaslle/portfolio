@@ -25,7 +25,6 @@ export const en: Translation = {
     roles: ['A project lead who codes', 'React Product Engineer', 'From the need to the demo'],
     lead: 'A project lead who codes: I scope the need, build the features myself, then run the demos. Two years of React front-end development, including one as an apprentice.',
     techs: 'Technologies',
-    hints: ['↓ my projects are further down', '↗ open to conversations and collaborations'],
   },
 
   about: {

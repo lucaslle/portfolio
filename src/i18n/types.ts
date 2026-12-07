@@ -54,7 +54,6 @@ export type Translation = {
     roles: string[]
     lead: string
     techs: string
-    hints: readonly string[]
   }
 
   about: {
