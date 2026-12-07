@@ -3,7 +3,7 @@ import { useTranslation } from '../i18n/useTranslation'
 import DecryptedText from './reactbits/DecryptedText/DecryptedText'
 
 const LEAVE_DELAY = 2200
-const REMOVE_DELAY = 2800
+const REMOVE_DELAY = 2900
 
 type LoaderProps = {
   onDone: () => void

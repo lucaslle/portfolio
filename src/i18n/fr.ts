@@ -25,7 +25,6 @@ export const fr: Translation = {
     roles: ['Chef de projet qui code', 'Product Engineer React', 'Du besoin à la démo'],
     lead: 'Chef de projet qui code : je cadre les besoins, je développe les features et je présente les démos. Deux ans de développement front en React, dont un an en alternance.',
     techs: 'Technologies',
-    hints: ['↓ découvrez mes projets plus bas', '↗ ouvert aux échanges et aux collaborations'],
   },
 
   about: {
