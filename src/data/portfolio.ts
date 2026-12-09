@@ -173,13 +173,12 @@ export const EDUCATION = [
 
 export type EducationId = (typeof EDUCATION)[number]['id']
 
-/** Début de l'alternance (15 août 2024) : l'expérience affichée s'en déduit. */
-const CAREER_START = { year: 2024, month: 8, day: 15 }
+/** Début de l'alternance (août 2024) : l'expérience affichée s'en déduit. */
+const CAREER_START = { year: 2024, month: 8 }
 
 export const getExperience = (now: Date = new Date()) => {
-  const elapsed = (now.getFullYear() - CAREER_START.year) * 12 + (now.getMonth() + 1 - CAREER_START.month)
-  // Le mois en cours n'est complet qu'à partir du jour anniversaire.
-  const total = now.getDate() < CAREER_START.day ? elapsed - 1 : elapsed
+  // Comme LinkedIn : mois calendaires, mois de début et mois en cours inclus.
+  const total = (now.getFullYear() - CAREER_START.year) * 12 + (now.getMonth() + 1 - CAREER_START.month) + 1
 
   return { years: Math.floor(total / 12), months: total % 12 }
 }
