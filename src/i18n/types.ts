@@ -119,6 +119,24 @@ export type Translation = {
     mailSubject: string
   }
 
+  chat: {
+    open: string
+    close: string
+    title: string
+    subtitle: string
+    intro: string
+    suggestions: readonly string[]
+    placeholder: string
+    send: string
+    thinking: string
+    reset: string
+    contact: string
+    errorRate: string
+    errorFailed: string
+    disclaimer: string
+    mockReply: string
+  }
+
   footer: string
   cv: string
   cvShort: string
@@ -126,8 +144,7 @@ export type Translation = {
   a11y: {
     mainNav: string
     languageSwitch: string
-    background: string
-    resetBackground: string
+    lightMode: string
     openMenu: string
     closeMenu: string
   }

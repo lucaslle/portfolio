@@ -1,7 +1,8 @@
 import { useCallback, useLayoutEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
-import { readBackground, storeBackground } from './backgroundStorage'
-import { applyPalette, buildPalette } from './palette'
+import { readMode, storeMode } from './modeStorage'
+import { applyPalette, buildPalette, THEME_BACKGROUNDS } from './palette'
+import type { ThemeMode } from './palette'
 import { ThemeContext } from './ThemeContext'
 
 type ThemeProviderProps = {
@@ -9,18 +10,21 @@ type ThemeProviderProps = {
 }
 
 export const ThemeProvider = ({ children }: ThemeProviderProps) => {
-  const [background, setBackgroundState] = useState(readBackground)
-  const palette = useMemo(() => buildPalette(background), [background])
+  const [mode, setModeState] = useState<ThemeMode>(readMode)
+  const palette = useMemo(() => buildPalette(THEME_BACKGROUNDS[mode]), [mode])
 
   // avant le premier affichage : pas de flash de la palette par défaut
-  useLayoutEffect(() => applyPalette(palette), [palette])
+  useLayoutEffect(() => {
+    applyPalette(palette)
+    document.documentElement.style.colorScheme = mode
+  }, [palette, mode])
 
-  const setBackground = useCallback((color: string) => {
-    setBackgroundState(color)
-    storeBackground(color)
+  const setMode = useCallback((next: ThemeMode) => {
+    setModeState(next)
+    storeMode(next)
   }, [])
 
-  const value = useMemo(() => ({ background, setBackground, palette }), [background, setBackground, palette])
+  const value = useMemo(() => ({ mode, setMode, palette }), [mode, setMode, palette])
 
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
 }

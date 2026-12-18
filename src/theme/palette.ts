@@ -28,7 +28,10 @@ const BASE = {
 
 export type Palette = Record<keyof typeof BASE | 'onAccent', string>
 
-export const DEFAULT_BACKGROUND = BASE.bg
+export type ThemeMode = 'dark' | 'light'
+
+// la même couleur est répétée dans le script d'index.html, qui évite le flash au chargement
+export const THEME_BACKGROUNDS: Record<ThemeMode, string> = { dark: BASE.bg, light: '#f6f2ff' }
 
 type Hsl = [number, number, number]
 
