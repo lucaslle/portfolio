@@ -1,9 +1,9 @@
 import { createContext } from 'react'
-import type { Palette } from './palette'
+import type { Palette, ThemeMode } from './palette'
 
 export type ThemeContextValue = {
-  background: string
-  setBackground: (color: string) => void
+  mode: ThemeMode
+  setMode: (mode: ThemeMode) => void
   palette: Palette
 }
 

@@ -6,7 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portfolio de Lucas Laliche — Product Engineer React et chef de projet. Je cadre, je développe les features et je fais les démos." />
     <meta name="theme-color" content="#07040e" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="dark light" />
+    <script>
+      try {
+        if (localStorage.getItem("portfolio:theme") === "light") {
+          document.documentElement.style.setProperty("--bg", "#f6f2ff");
+          document.documentElement.style.colorScheme = "light";
+        }
+      } catch (error) {}
+    </script>
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:site_name" content="Lucas Laliche" />

@@ -1,5 +1,6 @@
 import { useCallback, useState } from 'react'
 import { About } from './components/About'
+import { ChatWidget } from './components/ChatWidget'
 import { Contact } from './components/Contact'
 import { Footer } from './components/Footer'
 import { GridBackdrop } from './components/GridBackdrop'
@@ -9,6 +10,7 @@ import { Loader } from './components/Loader'
 import { Portfolio } from './components/Portfolio'
 import ClickSpark from './components/reactbits/ClickSpark/ClickSpark'
 import { SECTION_IDS } from './data/portfolio'
+import { IS_CHAT_ENABLED } from './hooks/useChat'
 import { useScrollSpy } from './hooks/useScrollSpy'
 import { useTheme } from './theme/useTheme'
 import { markIntroSeen, shouldPlayIntro } from './utils/introSeen'
@@ -41,7 +43,7 @@ export const App = () => {
         <Footer />
       </div>
 
-      {isLoading ? <Loader onDone={finishLoading} /> : null}
+      {isLoading ? <Loader onDone={finishLoading} /> : IS_CHAT_ENABLED ? <ChatWidget /> : null}
     </ClickSpark>
   )
 }

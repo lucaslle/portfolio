@@ -5,9 +5,9 @@ import { FULL_NAME } from '../data/portfolio'
 import { useContent } from '../i18n/useContent'
 import { useTranslation } from '../i18n/useTranslation'
 import type { SectionId } from '../types'
-import { BackgroundPicker } from './BackgroundPicker'
 import { CvLink } from './CvLink'
 import { LanguageSwitch } from './LanguageSwitch'
+import { ThemeSwitch } from './ThemeSwitch'
 
 type HeaderProps = {
   activeSection: SectionId
@@ -62,7 +62,7 @@ export const Header = ({ activeSection, onNavigate }: HeaderProps) => {
         </nav>
 
         <div className="header__tools">
-          <BackgroundPicker />
+          <ThemeSwitch />
           <LanguageSwitch />
           <button
             type="button"
