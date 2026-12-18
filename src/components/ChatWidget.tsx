@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import type { FormEvent, KeyboardEvent } from 'react'
 import { createPortal } from 'react-dom'
-import photo from '../assets/photo.webp'
 import { useChat } from '../hooks/useChat'
 import { useTranslation } from '../i18n/useTranslation'
 import { scrollToSection } from '../utils/scrollToSection'
+import { Companion } from './Companion'
 
 const MAX_LENGTH = 500
 
@@ -49,7 +49,7 @@ export const ChatWidget = () => {
       {isOpen ? (
         <section className="chat__panel" role="dialog" aria-label={t.chat.title} onKeyDown={handlePanelKeyDown}>
           <header className="chat__head">
-            <img className="chat__avatar" src={photo} alt="" width={40} height={40} />
+            <Companion size={44} isThinking={isLoading} />
             <div className="chat__who">
               <h3 className="chat__title">{t.chat.title}</h3>
               <p className="chat__subtitle">{t.chat.subtitle}</p>
@@ -124,7 +124,7 @@ export const ChatWidget = () => {
         </section>
       ) : (
         <button type="button" className="chat__launcher" onClick={() => setIsOpen(true)}>
-          <img className="chat__launcher-avatar" src={photo} alt="" width={32} height={32} />
+          <Companion size={36} />
           <span>{t.chat.open}</span>
         </button>
       )}
