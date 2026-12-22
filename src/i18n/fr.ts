@@ -54,7 +54,7 @@ export const fr: Translation = {
   },
 
   portfolio: {
-    title: 'Portfolio Showcase',
+    title: 'Mon portfolio',
     lead: 'Mes projets, mes compétences et mon parcours.',
     tabsLabel: 'Contenu du portfolio',
     tabs: {

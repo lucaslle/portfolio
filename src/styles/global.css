@@ -133,7 +133,7 @@ button {
 }
 
 .loader__text {
-  font: 800 clamp(40px, 8vw, 84px) / 1 var(--display);
+  font: 700 clamp(40px, 8vw, 84px) / 1 var(--display);
   letter-spacing: -0.02em;
   color: var(--ice);
 }
@@ -477,7 +477,7 @@ button {
 }
 
 .section-title {
-  font: 800 clamp(34px, 5vw, 56px) / 1.05 var(--display);
+  font: 700 clamp(34px, 5vw, 56px) / 1.05 var(--display);
   letter-spacing: -0.02em;
   text-align: center;
 }
@@ -535,7 +535,7 @@ button {
 .hero__headline {
   display: flex;
   flex-direction: column;
-  font: 800 clamp(44px, 5.4vw, 80px) / 0.96 var(--display);
+  font: 700 clamp(44px, 5.4vw, 80px) / 0.96 var(--display);
   letter-spacing: -0.03em;
 }
 
@@ -555,6 +555,8 @@ button {
 
 .hero__headline-line--accent {
   color: var(--lilac);
+  /* en clair, le lilas dérivé est presque noir : on garde un violet franc */
+  color: light-dark(#7c3aed, #c4a6ff);
 }
 
 /* copie du texte, visible seulement sous le curseur : le titre s'illumine là où l'on passe */
@@ -693,7 +695,7 @@ button {
 }
 
 .about__name {
-  font: 800 clamp(44px, 6.5vw, 88px) / 1 var(--display);
+  font: 700 clamp(44px, 6.5vw, 88px) / 1 var(--display);
   letter-spacing: -0.025em;
 }
 
@@ -808,7 +810,7 @@ button {
 }
 
 .stat__value {
-  font: 800 38px/1 var(--display);
+  font: 700 38px/1 var(--display);
   letter-spacing: -0.02em;
 }
 
@@ -1695,19 +1697,20 @@ button {
 .project-row__head {
   display: grid;
   /* colonne des liens à largeur fixe : les technos restent alignées d'une ligne à l'autre */
-  grid-template-columns: minmax(0, 1fr) 270px;
+  /* la dernière colonne (66px) correspond au « + » et à la marge : il reste au bord droit, avec ou sans liens */
+  grid-template-columns: minmax(0, 1fr) 270px 66px;
   align-items: center;
-  gap: 16px;
-  padding-right: 20px;
 }
 
 .project-row__toggle {
   display: grid;
-  grid-template-columns: 48px minmax(190px, 1.1fr) 2fr 30px;
+  grid-area: 1 / 1 / 2 / -1;
+  /* la colonne vide de 270px laisse la place aux liens, posés par-dessus */
+  grid-template-columns: 48px 112px minmax(170px, 1.1fr) 2fr 270px 30px;
   align-items: center;
   gap: 16px;
   width: 100%;
-  padding: 20px 0 20px 24px;
+  padding: 20px 20px 20px 24px;
   border: 0;
   background: none;
   cursor: pointer;
@@ -1732,6 +1735,42 @@ button {
 .project-row:hover .project-row__index,
 .project-row--open .project-row__index {
   -webkit-text-stroke-color: var(--lilac);
+}
+
+.project-row__shot {
+  width: 112px;
+  height: 63px;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.project-row__shot--none {
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--violet) 12%, transparent);
+  font: 700 22px/1 var(--display);
+  color: var(--lilac);
+}
+
+.project__shot {
+  display: block;
+  max-width: 640px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+}
+
+.project__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project__shot:focus-visible {
+  outline: 2px solid var(--lilac);
+  outline-offset: 2px;
 }
 
 .project-row__name {
@@ -1765,6 +1804,7 @@ button {
 }
 
 .project-row__chevron {
+  grid-column: -2;
   display: grid;
   place-items: center;
   width: 30px;
@@ -1792,6 +1832,8 @@ button {
 }
 
 .project-row__links {
+  position: relative;
+  grid-area: 1 / 2;
   display: flex;
   justify-content: flex-end;
   gap: 8px;
@@ -1805,12 +1847,11 @@ button {
 @media (max-width: 959px) {
   .project-row__head {
     grid-template-columns: 1fr;
-    gap: 0;
-    padding-right: 0;
   }
 
   .project-row__toggle {
-    grid-template-columns: 36px 1fr 30px;
+    grid-area: auto;
+    grid-template-columns: 72px 1fr 30px;
     gap: 8px 12px;
     padding: 20px 16px 16px 20px;
   }
@@ -1825,12 +1866,19 @@ button {
     grid-row: 1;
   }
 
+  /* sur petit écran, la vignette prend la place du numéro */
   .project-row__index {
-    font-size: 22px;
+    display: none;
+  }
+
+  .project-row__shot {
+    width: 72px;
+    height: 48px;
   }
 
   .project-row__links {
-    padding: 0 16px 16px calc(18px + 36px + 12px);
+    grid-area: auto;
+    padding: 0 16px 16px calc(20px + 72px + 12px);
   }
 
   .project-row__detail {
