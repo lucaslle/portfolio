@@ -1,3 +1,4 @@
+import { shotUrl } from '../data/portfolio'
 import { useTranslation } from '../i18n/useTranslation'
 import type { Project } from '../types'
 
@@ -10,6 +11,12 @@ export const ProjectDetail = ({ project }: ProjectDetailProps) => {
 
   return (
     <>
+      {project.demoUrl ? (
+        <a className="project__shot" href={project.demoUrl} target="_blank" rel="noreferrer" aria-label={`${project.title} — ${t.modal.liveDemo}`}>
+          <img src={shotUrl(project.id)} alt="" width={800} height={450} loading="lazy" />
+        </a>
+      ) : null}
+
       <p className="modal__detail">{project.detail}</p>
 
       {project.study ? (

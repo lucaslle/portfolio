@@ -13,6 +13,9 @@ export const CONTACT_EMAIL = 'lucas.laliche@gmail.com'
 export const FOOTER_YEAR = 2026
 export const CV_URL = `${import.meta.env.BASE_URL}CV_Lucas_LALICHE.pdf`
 
+/** Capture d'une démo en ligne : public/projects/<id>.webp, pour chaque projet qui a un demoUrl. */
+export const shotUrl = (projectId: string) => `${import.meta.env.BASE_URL}projects/${projectId}.webp`
+
 export const SECTION_IDS: SectionId[] = ['home', 'about', 'portfolio', 'contact']
 
 export const SOCIALS: Social[] = [

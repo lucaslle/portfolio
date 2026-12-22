@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { shotUrl } from '../data/portfolio'
 import { useContent } from '../i18n/useContent'
 import { useTranslation } from '../i18n/useTranslation'
 import type { ProjectFilter } from '../types'
@@ -53,6 +54,14 @@ export const ProjectsPanel = () => {
                   <span className="project-row__index" aria-hidden="true">
                     {String(index + 1).padStart(2, '0')}
                   </span>
+                  {project.demoUrl ? (
+                    <img className="project-row__shot" src={shotUrl(project.id)} alt="" width={112} height={63} loading="lazy" />
+                  ) : (
+                    // pas de démo publique : une tuile à l'initiale garde les lignes alignées
+                    <span className="project-row__shot project-row__shot--none" aria-hidden="true">
+                      {project.title[0]}
+                    </span>
+                  )}
                   <span className="project-row__name">
                     <span className="project-row__title">{project.title}</span>
                     <span className="project-row__kind">{project.kind}</span>
