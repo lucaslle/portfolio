@@ -84,7 +84,7 @@ const LIGHT_BACKGROUND_LUMINANCE = 0.18
 // contraste minimal d'un libellé blanc sur un bouton d'accent (texte gras, WCAG 1.4.11)
 const MIN_ACCENT_CONTRAST = 3
 
-const contrast = (a: string, b: string): number => {
+export const contrast = (a: string, b: string): number => {
   const [high, low] = [luminance(a), luminance(b)].sort((x, y) => y - x)
 
   return (high + 0.05) / (low + 0.05)

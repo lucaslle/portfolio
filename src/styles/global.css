@@ -2190,3 +2190,46 @@ button {
     transition: none;
   }
 }
+
+/* ---------- Mobile : cibles tactiles et pastille du chat ---------- */
+
+@media (max-width: 640px) {
+  .header__burger {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lang-switch__option {
+    min-width: 32px;
+    min-height: 32px;
+  }
+
+  .filters__button {
+    min-height: 40px;
+  }
+
+  .project__source {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .cv-link {
+    display: inline-block;
+    padding-block: 12px;
+  }
+
+  /* la pastille recouvrait le contenu : il ne reste que le chien, le libellé reste lu par les lecteurs d'écran */
+  .chat__launcher {
+    padding: 4px;
+  }
+
+  .chat__launcher > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
