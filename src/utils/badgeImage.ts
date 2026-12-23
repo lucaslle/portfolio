@@ -40,7 +40,7 @@ const buildFront = (role: string, palette: Palette): string => `
   <text x="64" y="860" fill="${palette.text}" font-family="sans-serif" font-weight="800" font-size="64">${FULL_NAME}</text>
   <text x="64" y="916" fill="${palette.lilac}" font-family="monospace" font-size="28">${role}</text>
   <rect x="64" y="960" width="672" height="2" fill="${palette.lilac}" fill-opacity="0.25"/>
-  <text x="64" y="1020" fill="${palette.shiny}" font-family="monospace" font-size="22" letter-spacing="3">REACT · TYPESCRIPT · IA</text>
+  <text x="64" y="1020" fill="${palette.shiny}" font-family="monospace" font-size="22" letter-spacing="3">REACT · PYTHON · IA</text>
 </svg>`
 
 const buildBack = (palette: Palette): string => `

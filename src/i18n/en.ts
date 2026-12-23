@@ -4,11 +4,11 @@ export const en: Translation = {
   tag: 'EN',
   switchTo: 'View this site in English',
 
-  documentTitle: 'Lucas Laliche — React Product Engineer & Project Lead',
+  documentTitle: 'Lucas Laliche — Full Stack Product Engineer',
   documentDescription:
-    'Portfolio of Lucas Laliche — React Product Engineer and project lead. I scope the need, build the features and run the demos.',
+    'Portfolio of Lucas Laliche — full stack Product Engineer (React, Python) and project lead. I scope the need, build the features and run the demos.',
 
-  role: 'Product Engineer · Project Lead',
+  role: 'Product Engineer · Full Stack',
 
   nav: {
     home: 'Home',
@@ -20,17 +20,17 @@ export const en: Translation = {
   loader: 'Loading',
 
   hero: {
-    badge: '2 years of experience · Front-end & project lead',
-    headline: ['Product Engineer', 'React.'],
-    roles: ['A project lead who codes', 'React Product Engineer', 'From the need to the demo'],
-    lead: 'A project lead who codes: I scope the need, build the features myself, then run the demos. Two years of React front-end development, including one as an apprentice.',
+    badge: '2 years of experience · Full stack & project lead',
+    headline: ['Product Engineer', 'Full Stack.'],
+    roles: ['A project lead who codes', 'React & Python developer', 'From the need to the demo'],
+    lead: 'A project lead who codes: I scope the need, build the features in React and Python, then run the demos. Two years of experience, including one as an apprentice.',
     techs: 'Technologies',
   },
 
   about: {
     eyebrow: 'About',
     story:
-      'React Product Engineer and project lead: I bridge the gap between the need and the code. I scope the work with the Product Owner and the designers, build the features myself, run the Scrum ceremonies of a 14-person team, then present them in demos and deploy. Two years of front-end development, including one as an apprentice, with some Python and a genuine interest in AI.',
+      'Full stack Product Engineer and project lead: I bridge the gap between the need and the code. I scope the work with the Product Owner and the designers, build the features myself in React and Python, run the Scrum ceremonies of a 14-person team, then present them in demos and deploy. Two years of experience, including one as an apprentice, with a genuine interest in AI: I integrated a chatbot with read and write MCP servers.',
     quote: 'Bridging the gap between the need and the code.',
     viewProjects: 'View projects',
     contact: 'Get in touch',
@@ -91,14 +91,14 @@ export const en: Translation = {
     ged: {
       kind: 'Professional project',
       title: 'SaaS DMS',
-      blurb: 'The React front end of a SaaS document management system: folder tree, validation circuits, invoices, tasks and a guest portal.',
+      blurb: 'A SaaS document management system in React and Python: folder tree, validation circuits, invoices, tasks and a guest portal.',
       cat: 'Web application',
       detail:
-        'React front end of a SaaS document management and validation workflow application, sold to companies and used by over 600 people. It covers the document tree, validation circuits, invoices, tasks, statistics, a portal for external guests and the administration of users, teams and absences. The interface exists in 7 languages.',
+        'SaaS document management and validation workflow application, with a React front end and a Python back end, sold to companies and used by over 600 people. It covers the document tree, validation circuits, invoices, tasks, statistics, a portal for external guests and the administration of users, teams and absences. The interface exists in 7 languages.',
       study: {
         context:
           'Hundreds of users need to find their documents, get them validated and follow their files, with fine-grained access rights and external guests who only reach their own scope.',
-        role: 'Front-end developer for about 2 years, first contributor to the repository (about 20% of commits) in a team of around ten developers. Some requirements scoping, and Scrum within the team.',
+        role: 'Front-end developer for about 2 years, first contributor to the front-end repository (about 20% of commits) in a team of around ten developers, then development of the Python back end. Some requirements scoping, and Scrum within the team.',
         choices: [
           'A translation check that blocks the commit: across the 7 languages, it detects missing and extra keys compared with the reference language.',
           'Configuration loaded at runtime, with no third-party feature-flag service: a single Docker image serves every environment.',
@@ -314,6 +314,7 @@ export const en: Translation = {
   },
 
   skillGroups: {
+    ai: { name: 'Artificial intelligence', proof: 'Chatbot built into the DMS with read and write MCP servers.' },
     frontend: { name: 'Front-end', proof: 'SaaS DMS: about 2 years of front-end development in production, 3D scene on Claude Manage Office.' },
     quality: {
       name: 'Quality & tooling',
@@ -325,7 +326,7 @@ export const en: Translation = {
     },
     backend: {
       name: 'Back-end',
-      proof: 'FastAPI and PostgreSQL API on Arosaje, Python on the DMS.',
+      proof: 'Python back end (FastAPI, GraphQL) on the DMS, FastAPI and PostgreSQL API on A’rosa-je.',
     },
     management: {
       name: 'Project management',
@@ -344,17 +345,19 @@ export const en: Translation = {
 
   jobs: {
     j1: {
-      role: 'React Developer & Project Management',
+      role: 'Full Stack Developer & Project Management',
       place: 'Rillieux-la-Pape · Permanent',
       period: 'Oct. 2025 — now',
       summary:
         'I run projects end to end: from gathering the need to going live, while staying hands-on with the code.',
       bullets: [
         'End-to-end project management: needs analysis, estimates and delivery commitments, mockups, development, client demo, then deployment.',
-        'SaaS DMS, React front end: a document management platform (search, preview, fine-grained rights and permissions) used by more than 600 people.',
+        'SaaS DMS (React and Python): a document management platform (search, preview, fine-grained rights and permissions) used by more than 600 people.',
+        'Python back end (FastAPI, GraphQL, SQLAlchemy).',
+        'Integration of an AI chatbot with read and write MCP servers.',
         'Front-end architecture: responsive, modular and maintainable interfaces (component architecture, API integration, state management).',
         'Scrum Master: running agile ceremonies and clearing blockers for a team of 14.',
-        'Close work with the Product Owner, designers and back-end developers, proposing technical and UX choices.',
+        'Close work with the Product Owner, designers and developers, proposing technical and UX choices.',
       ],
     },
     j2: {
