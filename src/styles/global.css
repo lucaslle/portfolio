@@ -2242,6 +2242,16 @@ button {
 /* ---------- Mobile : cibles tactiles et pastille du chat ---------- */
 
 @media (max-width: 640px) {
+  /* les cibles agrandies ne doivent pas faire passer l'en-tête sur deux lignes, jusqu'à 320px */
+  .header {
+    gap: 8px;
+    padding-inline: 8px;
+  }
+
+  .header__tools {
+    gap: 4px;
+  }
+
   .header__burger {
     width: 40px;
     height: 40px;

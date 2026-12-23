@@ -4,11 +4,11 @@ export const fr: Translation = {
   tag: 'FR',
   switchTo: 'Afficher le site en français',
 
-  documentTitle: 'Lucas Laliche — Product Engineer React & Chef de projet',
+  documentTitle: 'Lucas Laliche — Product Engineer Full Stack',
   documentDescription:
-    'Portfolio de Lucas Laliche — Product Engineer React et chef de projet. Je cadre, je développe les features et je fais les démos.',
+    'Portfolio de Lucas Laliche — Product Engineer full stack (React, Python) et chef de projet. Je cadre, je développe les features et je fais les démos.',
 
-  role: 'Product Engineer · Chef de projet',
+  role: 'Product Engineer · Full Stack',
 
   nav: {
     home: 'Accueil',
@@ -20,17 +20,17 @@ export const fr: Translation = {
   loader: 'Chargement',
 
   hero: {
-    badge: '2 ans d’expérience · Front-end & chef de projet',
-    headline: ['Product Engineer', 'React.'],
-    roles: ['Chef de projet qui code', 'Product Engineer React', 'Du besoin à la démo'],
-    lead: 'Chef de projet qui code : je cadre les besoins, je développe les features et je présente les démos. Deux ans de développement front en React, dont un an en alternance.',
+    badge: '2 ans d’expérience · Full stack & chef de projet',
+    headline: ['Product Engineer', 'Full Stack.'],
+    roles: ['Chef de projet qui code', 'Développeur React & Python', 'Du besoin à la démo'],
+    lead: 'Chef de projet qui code : je cadre les besoins, je développe les features en React et en Python, puis je présente les démos. Deux ans d’expérience, dont un an en alternance.',
     techs: 'Technologies',
   },
 
   about: {
     eyebrow: 'À propos',
     story:
-      'Product Engineer React et chef de projet : je fais le pont entre le besoin et le code. Je cadre avec le Product Owner et les designers, je développe les features moi-même, j’anime les cérémonies Scrum d’une équipe de 14 personnes, puis je présente en démo et je déploie. Deux ans de développement front, dont un an en alternance, avec un peu de Python et un vrai intérêt pour l’IA.',
+      'Product Engineer full stack et chef de projet : je fais le pont entre le besoin et le code. Je cadre avec le Product Owner et les designers, je développe les features moi-même en React et en Python, j’anime les cérémonies Scrum d’une équipe de 14 personnes, puis je présente en démo et je déploie. Deux ans d’expérience, dont un an en alternance, avec un vrai intérêt pour l’IA : j’ai intégré un chatbot avec des serveurs MCP de lecture et d’écriture.',
     quote: 'Faire le pont entre le besoin et le code.',
     viewProjects: 'Voir les projets',
     contact: 'Me contacter',
@@ -91,14 +91,14 @@ export const fr: Translation = {
     ged: {
       kind: 'Projet professionnel',
       title: 'GED en SaaS',
-      blurb: 'Le front React d’une gestion documentaire en SaaS : arborescence, circuits de validation, factures, tâches et portail invités.',
+      blurb: 'Une gestion documentaire en SaaS, en React et Python : arborescence, circuits de validation, factures, tâches et portail invités.',
       cat: 'Application web',
       detail:
-        'Front React d’une application SaaS de gestion électronique de documents et de workflows de validation, éditée pour des entreprises et utilisée par plus de 600 personnes. On y trouve l’arborescence des documents, les circuits de validation, les factures, les tâches, les statistiques, un portail pour les invités externes et l’administration des utilisateurs, des équipes et des absences. L’interface existe en 7 langues.',
+        'Application SaaS de gestion électronique de documents et de workflows de validation, avec un front React et un back-end Python, éditée pour des entreprises et utilisée par plus de 600 personnes. On y trouve l’arborescence des documents, les circuits de validation, les factures, les tâches, les statistiques, un portail pour les invités externes et l’administration des utilisateurs, des équipes et des absences. L’interface existe en 7 langues.',
       study: {
         context:
           'Des centaines d’utilisateurs doivent retrouver leurs documents, les faire valider et suivre leurs dossiers, avec des droits d’accès fins et des invités externes qui n’ont accès qu’à leur périmètre.',
-        role: 'Développeur front pendant environ 2 ans, premier contributeur du dépôt (environ 20 % des commits) dans une équipe d’une dizaine de développeurs. Un peu de cadrage des besoins, et du Scrum au sein de l’équipe.',
+        role: 'Développeur front pendant environ 2 ans, premier contributeur du dépôt front (environ 20 % des commits) dans une équipe d’une dizaine de développeurs, puis développement du back-end Python. Un peu de cadrage des besoins, et du Scrum au sein de l’équipe.',
         choices: [
           'Un contrôle des traductions bloquant au commit : il détecte, dans les 7 langues, les clés manquantes et les clés en trop par rapport à la langue de référence.',
           'Une configuration chargée au runtime, sans service tiers de feature flags : une seule image Docker sert tous les environnements.',
@@ -314,6 +314,7 @@ export const fr: Translation = {
   },
 
   skillGroups: {
+    ai: { name: 'Intelligence artificielle', proof: 'Chatbot intégré à la GED avec des serveurs MCP de lecture et d’écriture.' },
     frontend: { name: 'Front-end', proof: 'GED SaaS : environ 2 ans de développement front en production, scène 3D sur Claude Manage Office.' },
     quality: {
       name: 'Qualité & outils',
@@ -325,7 +326,7 @@ export const fr: Translation = {
     },
     backend: {
       name: 'Back-end',
-      proof: 'API FastAPI et PostgreSQL sur Arosaje, Python sur la GED.',
+      proof: 'Back-end Python (FastAPI, GraphQL) sur la GED, API FastAPI et PostgreSQL sur A’rosa-je.',
     },
     management: {
       name: 'Gestion de projet',
@@ -344,17 +345,19 @@ export const fr: Translation = {
 
   jobs: {
     j1: {
-      role: 'Développeur React & Gestion de projet',
+      role: 'Développeur Full Stack & Gestion de projet',
       place: 'Rillieux-la-Pape · CDI',
       period: 'Oct. 2025 — auj.',
       summary:
         'Je pilote des projets de bout en bout : du recueil du besoin jusqu’à la mise en production, en restant sur le code.',
       bullets: [
         'Pilotage de projet de A à Z : analyse du besoin, estimation et engagement sur les délais, maquettes, développement, démo client puis déploiement.',
-        'GED en SaaS, côté front React : plateforme de gestion électronique de documents (recherche, prévisualisation, droits et autorisations fins), utilisée par plus de 600 utilisateurs.',
+        'GED en SaaS (React et Python) : plateforme de gestion électronique de documents (recherche, prévisualisation, droits et autorisations fins), utilisée par plus de 600 utilisateurs.',
+        'Back-end en Python (FastAPI, GraphQL, SQLAlchemy).',
+        'Intégration d’un chatbot IA avec des serveurs MCP de lecture et d’écriture.',
         'Architecture frontend : interfaces réactives, modulaires et maintenables (architecture composants, intégration d’API, gestion d’état).',
         'Scrum Master : animation des cérémonies agiles et levée des blocages pour une équipe de 14 personnes.',
-        'Travail étroit avec le Product Owner, les designers et les développeurs backend, avec une force de proposition sur les choix techniques et UX.',
+        'Travail étroit avec le Product Owner, les designers et les développeurs, avec une force de proposition sur les choix techniques et UX.',
       ],
     },
     j2: {

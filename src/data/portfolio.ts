@@ -145,9 +145,10 @@ export const SKILL_GROUPS = [
     id: 'frontend',
     items: ['React', 'TypeScript', 'Chakra UI', 'Zustand', 'Apollo / GraphQL', 'react-hook-form + Zod', 'i18next', 'HTML / CSS', 'Three.js'],
   },
+  { id: 'backend', items: ['Python', 'FastAPI', 'GraphQL', 'SQLAlchemy', 'Alembic', 'PostgreSQL'] },
+  { id: 'ai', items: ['MCP', 'LLM', 'Tool calling', 'Prompt engineering'] },
   { id: 'quality', items: ['Vitest', 'Testing Library', 'Biome', 'Git', 'GitLab CI', 'Docker', 'Claude Code'] },
   { id: 'mobile', items: ['Flutter', 'Dart', 'Bloc'] },
-  { id: 'backend', items: ['Python', 'FastAPI', 'GraphQL', 'PostgreSQL'] },
   { id: 'management', items: ['Scrum'] },
 ] as const satisfies readonly { id: string; items: readonly string[] }[]
 
@@ -161,7 +162,7 @@ const SKILL_COUNT = SKILL_GROUPS.reduce((total, group) => total + group.items.le
  * ------------------------------------------------------------------ */
 
 export const JOBS = [
-  { id: 'j1', company: 'XEFI', stack: ['React', 'TypeScript', 'Chakra UI', 'GraphQL', 'Vitest', 'Python', 'Flutter', 'Scrum'] },
+  { id: 'j1', company: 'XEFI', stack: ['React', 'TypeScript', 'Chakra UI', 'GraphQL', 'Vitest', 'Python', 'FastAPI', 'MCP', 'Flutter', 'Scrum'] },
   { id: 'j2', company: 'XEFI', stack: ['React', 'TypeScript'] },
   { id: 'j3', company: 'Hospices Civils de Lyon (HCL)', stack: [] },
 ] as const satisfies readonly { id: string; company: string; stack: readonly string[] }[]
